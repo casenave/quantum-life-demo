@@ -1,28 +1,25 @@
 # Quantum Life — Web demo
 
-[Play Quantum Life](https://casenave.github.io/quantum-life-demo/) · desktop browser with WebGL 2, keyboard and mouse (available after the first successful deployment).
+[Play Quantum Life](https://casenave.github.io/quantum-life-demo/) · desktop browser with WebGL 2, keyboard and mouse.
 
 All Systems Operational. A fictional workplace satire. Choose actions in the prologue, then play the arcade phase with WASD or ZQSD and mouse, Space to jump, E to pick up the arcade prop, left click to interact with targets, and Esc to release the pointer.
 
-This repository hosts the compiled game pack and the GitHub Pages deployment.
-It pairs the pack with the official Godot 4.7.2 Compatibility Web template
-without threads. The build copies the matching engine JavaScript, WASM and
-both audio worklet scripts under the `index` executable name. Missing or
-empty runtime files fail the build. See [the asset notices](site/ASSET-LICENSES.txt)
-and [the game licence](site/LICENSE.txt).
+This public repository hosts the static Godot Web export on the `gh-pages`
+branch. See [the asset notices](../../tree/gh-pages/ASSET-LICENSES.txt)
+and [the game licence](../../tree/gh-pages/LICENSE.txt).
 
 ## Deployment
 
-- Set Settings → Pages → Source to **GitHub Actions**.
-- Configure a `private-build` environment restricted to the `main` branch,
-  with the `GAME_FACTORY_READ_TOKEN` environment secret granting read-only
-  Contents access to the private game-factory repository.
-- Before first publication, confirm redistribution rights for the game-local
-  background illustration and both music files, and update the asset notices
-  as needed. The Web pack includes these files when present in the source.
-- Run **Deploy Quantum Life to GitHub Pages** manually from Actions on
-  `main`. As with Terrible Movers, this builds a fresh pack from the private
-  source. Only the public site is uploaded to Pages.
+- GitHub Pages serves the root of `gh-pages` (Settings → Pages → Deploy from a branch).
+- From the private Game Factory repository, manually dispatch **Publish Web demo (local runner)** on `main` and select `quantum_life`.
+- The private self-hosted runner compiles the game, validates its Web files
+  and pushes only the static output to `gh-pages`. GitHub Pages publishes
+  the new site automatically.
+- This repository does not need its own compilation workflow or access to
+  the private source repository. Remove the obsolete `GAME_FACTORY_READ_TOKEN`
+  environment secret here after migration; do not revoke a token used elsewhere.
+
+Confirm redistribution rights for game artwork and audio before publishing.
 
 The compiled pack is not a confidentiality or DRM boundary: distributed
 resources may be inspected or extracted. Do not include confidential assets.
