@@ -1,0 +1,14 @@
+# Assets
+
+The three temporary animated character models are from Quaternius, Ultimate Animated Character Pack (CC0-1.0). Canonical models and provenance reside in shared/assets; synchronized copies preserve original rigging and animation data.
+
+The office props are generated using Godot primitives.
+
+## Sound effects
+
+- HaelDB — [Male Grunt/Yelling sounds](https://opengameart.org/content/male-gruntyelling-sounds), CC0-1.0 (one of the original author's offered licenses). Three nonverbal recordings from performer 3, trimmed/normalized to mono WAV by the ai-safety-doom project. The [pinned mirror's audio notes](https://github.com/transitive-bullshit/ai-safety-doom/blob/de99fce98d664c218944ec030859251f26c6bccf/public/game/audio/README.md) document the original takes, processing and checksums. The game uses two short grunts and a longer yell.
+- Kenney — [Impact Sounds](https://kenney.nl/assets/impact-sounds), CC0-1.0: medium metal and heavy glass impacts, reused from the existing asset registry.
+
+The importer verifies the pinned SHA-256 for each asset and records provenance.
+The game-local illustration and music files are separate; their redistribution
+rights still require documented confirmation.
