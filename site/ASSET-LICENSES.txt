@@ -1,0 +1,13 @@
+# License notices — Quantum Life
+
+- Quaternius — Ultimate Animated Character Pack — CC0-1.0.
+  Casual Male, Casual Female and Worker Male models.
+  https://quaternius.com/
+- Office props: generated from Godot primitives.
+
+Game-local background art and the two optional soundtrack files require
+confirmation of redistribution rights before publication. Update this notice
+with the applicable credits and licences before running the first deployment.
+
+The Godot engine licence and third-party copyright notices are included
+by the Pages workflow.
